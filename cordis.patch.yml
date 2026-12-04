@@ -1,0 +1,11 @@
+- insert:
+    - id: local-turn-limit-guard
+      name: '@local/dsh-turn-limit-guard'
+      isolate:
+        compaction: true
+      config:
+        providers: []
+        models: []
+        threshold: 85
+        summaryMaxTokens: 8192
+        statusFile: ''

@@ -1,0 +1,16 @@
+node_modules/
+.dsh-repair/
+.dsh/
+.env
+.env.*
+!.env.example
+*.log
+*.jsonl
+*.jsonl.zstd
+*.sqlite
+*.sqlite-*
+*.db
+coverage/
+.tmp/
+.DS_Store
+Thumbs.db
